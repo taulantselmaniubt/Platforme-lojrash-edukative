@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Cyberdeck Arcade</title>
+  <meta name="description" content="Create an account for Cyberdeck Arcade.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small>ARCADE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+     
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+        <article class="card form-card">
+          <h1>Create account</h1>
+          <form id="registerForm" novalidate>
+            <fieldset>
+              <legend>Account</legend>
+              <div class="row">
+                <div class="field">
+                  <label for="username">Username</label>
+                  <input type="text" id="username" name="username" autocomplete="username" required>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="password">Password</label>
+                  <div class="password-field">
+                    <input type="password" id="password" name="password" autocomplete="new-password" required>
+                    <button type="button" class="toggle-password" data-target="password" aria-pressed="false">Show</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="confirm">Confirm password</label>
+                  <div class="password-field">
+                    <input type="password" id="confirm" name="confirm" autocomplete="new-password" required>
+                    <button type="button" class="toggle-password" data-target="confirm" aria-pressed="false">Show</button>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>About you</legend>
+              <div class="field">
+                <label for="country">Country</label>
+                <select id="country" name="country" required>
+                  <option value="">-- choose --</option>
+                  <option>Albania</option>
+                  <option>Kosovo</option>
+                  <option>North Macedonia</option>
+                  <option>Switzerland</option>
+                  <option>France</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <span>Level</span>
+                <div class="option-group">
+                  <label class="option"><input type="radio" name="level" value="Beginner"> Beginner</label>
+                  <label class="option"><input type="radio" name="level" value="Intermediate"> Intermediate</label>
+                  <label class="option"><input type="radio" name="level" value="Advanced"> Advanced</label>
+                </div>
+              </div>
+              <div class="field">
+                <span>Interests</span>
+                <div class="option-group">
+                  <label class="option"><input type="checkbox" name="interest" value="Security"> Security</label>
+                  <label class="option"><input type="checkbox" name="interest" value="Electronics"> Electronics</label>
+                  <label class="option"><input type="checkbox" name="interest" value="Programming"> Programming</label>
+                </div>
+              </div>
+              <label class="option"><input type="checkbox" name="terms" id="terms"> I accept the terms</label>
+            </fieldset>
+
+            <p class="message" id="formMessage" aria-live="polite"></p>
+            <div class="button-row">
+              <button class="btn" type="submit">Register</button>
+              <a class="btn btn-outline" href="login.html">I already have an account</a>
+            </div>
+          </form>
+        </article>
+      </div>
+      <aside>
+        <section class="card">
+          <h2>Good password?</h2>
+          <ul class="steps">
+            <li>At least 6 characters (longer is better).</li>
+            <li>Mix letters and numbers.</li>
+            <li>Do not reuse it on other sites.</li>
+          </ul>
+        </section>
+        <section class="card">
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Cyberdeck Arcade</p>
+    
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz | Cyberdeck Arcade</title>
+  <meta name="description" content="Cyber quiz with points and a leaderboard.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small>ARCADE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="puzzle.html">Puzzle</a></li>
+        <li><a href="hack.html">Hack</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+        <article class="card">
+          <h1>Cyber Quiz</h1>
+
+          <div id="quizLocked" hidden>
+            <p>You need an account to play the quiz so your points can be saved.</p>
+            <div class="button-row">
+              <a class="btn" href="login.html">Log in</a>
+              <a class="btn btn-outline" href="register.html">Register</a>
+            </div>
+          </div>
+
+          <div id="quizGame">
+            <p class="stats" id="stats">Loading...</p>
+            <div class="question-box" id="questionBox">
+              <h2 id="questionText"></h2>
+              <div class="choices" id="choices"></div>
+              <p class="message" id="feedback" aria-live="polite"></p>
+              <div class="button-row"><button class="btn" id="nextBtn" type="button" hidden>Next question</button></div>
+            </div>
+            <div id="result" hidden>
+              <h2>Round finished</h2>
+              <p id="resultText"></p>
+            </div>
+            <div class="button-row"><button class="btn btn-outline" id="restartBtn" type="button">New round</button></div>
+          </div>
+        </article>
+      </div>
+
+      <aside>
+        <section class="card">
+          <h2>Leaderboard</h2>
+          <ol class="leaderboard" id="leaderboard"></ol>
+        </section>
+        <section class="card">
+          <h2>Rules</h2>
+          <p class="muted">10 questions per round. Each right answer gives 10 points. Points are saved on your account.</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Cyberdeck Arcade - student project</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hack | Cyberdeck Arcade</title>
+  <meta name="description" content="Guess the password with clues and hints.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small>ARCADE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="puzzle.html">Puzzle</a></li>
+        <li><a href="hack.html" aria-current="page">Hack</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+        <article class="card">
+          <h1>Hack Terminal</h1>
+          <p>One of the words below is the password. Pick a word and the terminal tells you how many letters are in the <strong>right place</strong>.</p>
+          <p class="stats">Tries left: <span id="hackTries">6</span></p>
+          <p class="mask" id="hackMask" aria-label="Password mask"></p>
+          <p class="message" id="hackClue" hidden></p>
+          <div class="word-list" id="wordList"></div>
+          <p class="message" id="hackMessage" aria-live="polite"></p>
+
+          <h2>Hints</h2>
+          <div class="button-row">
+            <button class="btn btn-small btn-outline" id="hintClue" type="button">Show clue</button>
+            <button class="btn btn-small btn-outline" id="hintFirst" type="button">First letter</button>
+            <button class="btn btn-small btn-outline" id="hintLast" type="button">Last letter</button>
+            <button class="btn btn-small btn-outline" id="hintRemove" type="button">Remove a wrong word (2)</button>
+            <button class="btn btn-small" id="hackNew" type="button">New game</button>
+          </div>
+
+          <h2>Guess log</h2>
+          <ul class="guess-log" id="guessLog"></ul>
+        </article>
+      </div>
+
+      <aside>
+        <section class="card">
+          <h2>How to win</h2>
+          <ol class="steps">
+            <li>Read the clue.</li>
+            <li>Pick a word.</li>
+            <li>Check how many letters match in the same position.</li>
+            <li>Remove words that cannot fit.</li>
+          </ol>
+        </section>
+        <section class="card">
+          <h2>Example</h2>
+          <p class="muted">Password: LASER. Guess LOGIC: only the L is in place, so 1 of 5.</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Cyberdeck Arcade </p>
+
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/hack.js"></script>
+</body>
+</html>

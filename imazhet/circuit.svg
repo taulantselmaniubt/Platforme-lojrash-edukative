@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Glowing circuit board with a central processor chip">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#b967ff" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="bg" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#2b0a4d"/>
+      <stop offset="1" stop-color="#0d0221"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+
+  <!-- traces from the chip to the edges -->
+  <g fill="none" stroke-width="5" filter="url(#glow)">
+    <path d="M322 260 V150 H100 V50" stroke="#ff2a6d"/>
+    <path d="M362 260 V110 H600 V40" stroke="#b967ff"/>
+    <path d="M402 260 V60" stroke="#ff71ce"/>
+    <path d="M442 260 V190 H700 V130" stroke="#b967ff"/>
+    <path d="M482 260 V220 H760" stroke="#ff2a6d"/>
+    <path d="M322 540 V650 H120 V760" stroke="#b967ff"/>
+    <path d="M402 540 V740" stroke="#ff2a6d"/>
+    <path d="M482 540 V620 H680 V760" stroke="#ff71ce"/>
+    <path d="M260 322 H150 V420 H40" stroke="#ff2a6d"/>
+    <path d="M260 482 H200 V560 H60" stroke="#b967ff"/>
+    <path d="M540 342 H640 V440 H770" stroke="#b967ff"/>
+    <path d="M540 442 H600 V520 H740" stroke="#ff2a6d"/>
+  </g>
+
+  <!-- pads at the end of the traces -->
+  <g filter="url(#glow)">
+    <circle cx="100" cy="50" r="10" fill="#ff2a6d"/><circle cx="600" cy="40" r="10" fill="#b967ff"/>
+    <circle cx="402" cy="60" r="10" fill="#ff71ce"/><circle cx="700" cy="130" r="10" fill="#b967ff"/>
+    <circle cx="760" cy="220" r="10" fill="#ff2a6d"/><circle cx="120" cy="760" r="10" fill="#b967ff"/>
+    <circle cx="402" cy="740" r="10" fill="#ff2a6d"/><circle cx="680" cy="760" r="10" fill="#ff71ce"/>
+    <circle cx="40" cy="420" r="10" fill="#ff2a6d"/><circle cx="60" cy="560" r="10" fill="#b967ff"/>
+    <circle cx="770" cy="440" r="10" fill="#b967ff"/><circle cx="740" cy="520" r="10" fill="#ff2a6d"/>
+  </g>
+
+  <!-- central chip: pins first, then the body -->
+  <g fill="#b967ff">
+    <rect x="315" y="258" width="14" height="34"/><rect x="355" y="258" width="14" height="34"/><rect x="395" y="258" width="14" height="34"/><rect x="435" y="258" width="14" height="34"/><rect x="475" y="258" width="14" height="34"/>
+    <rect x="315" y="508" width="14" height="34"/><rect x="355" y="508" width="14" height="34"/><rect x="395" y="508" width="14" height="34"/><rect x="435" y="508" width="14" height="34"/><rect x="475" y="508" width="14" height="34"/>
+    <rect x="258" y="315" width="34" height="14"/><rect x="258" y="355" width="34" height="14"/><rect x="258" y="395" width="34" height="14"/><rect x="258" y="435" width="34" height="14"/><rect x="258" y="475" width="34" height="14"/>
+    <rect x="508" y="315" width="34" height="14"/><rect x="508" y="355" width="34" height="14"/><rect x="508" y="395" width="34" height="14"/><rect x="508" y="435" width="34" height="14"/><rect x="508" y="475" width="34" height="14"/>
+  </g>
+  <rect x="290" y="290" width="220" height="220" rx="12" fill="#1a0933" stroke="#ff2a6d" stroke-width="5" filter="url(#glow)"/>
+  <circle cx="318" cy="318" r="7" fill="#ff2a6d"/>
+  <text x="400" y="392" text-anchor="middle" font-family="monospace" font-size="52" font-weight="bold" fill="#f3e8ff">CPU</text>
+  <text x="400" y="440" text-anchor="middle" font-family="monospace" font-size="34" fill="#ff71ce">3000</text>
+
+  <!-- top-left: resistor -->
+  <g fill="none" stroke="#05ffa1" stroke-width="4" filter="url(#glow)">
+    <path d="M30 100 H60 l12 -24 l24 48 l24 -48 l24 48 l12 -24 H190"/>
+  </g>
+  <text x="110" y="150" text-anchor="middle" font-family="monospace" font-size="22" fill="#05ffa1">10k</text>
+
+  <!-- top-right: capacitor -->
+  <g stroke="#ff71ce" stroke-width="5" filter="url(#glow)">
+    <line x1="640" y1="60" x2="640" y2="110"/><line x1="660" y1="60" x2="660" y2="110"/>
+    <line x1="610" y1="85" x2="640" y2="85"/><line x1="660" y1="85" x2="690" y2="85"/>
+  </g>
+
+  <!-- bottom-left: diode -->
+  <g fill="none" stroke="#ffd166" stroke-width="5" filter="url(#glow)">
+    <path d="M60 700 H110 M150 700 H200"/>
+    <path d="M110 672 V728 L150 700 Z"/>
+    <line x1="150" y1="672" x2="150" y2="728"/>
+  </g>
+
+  <!-- bottom-right: battery box -->
+  <rect x="590" y="660" width="150" height="70" rx="8" fill="none" stroke="#ff2a6d" stroke-width="5" filter="url(#glow)"/>
+  <rect x="740" y="685" width="14" height="20" fill="#ff2a6d"/>
+  <text x="665" y="708" text-anchor="middle" font-family="monospace" font-size="38" font-weight="bold" fill="#f3e8ff">5V</text>
+</svg>

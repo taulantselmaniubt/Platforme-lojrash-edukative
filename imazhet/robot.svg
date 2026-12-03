@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Friendly cyberpunk robot face">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#4a1580"/>
+      <stop offset="1" stop-color="#0d0221"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="300" fill="none" stroke="#b967ff" stroke-width="3" stroke-dasharray="14 12" opacity="0.5"/>
+  <circle cx="400" cy="360" r="340" fill="none" stroke="#ff2a6d" stroke-width="2" opacity="0.4"/>
+
+  <!-- antenna -->
+  <line x1="400" y1="150" x2="400" y2="205" stroke="#b967ff" stroke-width="8"/>
+  <circle cx="400" cy="135" r="20" fill="#ff2a6d" filter="url(#glow)"/>
+
+  <!-- ears -->
+  <rect x="185" y="290" width="48" height="130" rx="12" fill="#ff2a6d"/>
+  <rect x="567" y="290" width="48" height="130" rx="12" fill="#ff2a6d"/>
+
+  <!-- head -->
+  <rect x="230" y="200" width="340" height="300" rx="44" fill="#2a0f4d" stroke="#b967ff" stroke-width="7"/>
+  <g fill="#b967ff">
+    <circle cx="260" cy="230" r="7"/><circle cx="540" cy="230" r="7"/>
+    <circle cx="260" cy="470" r="7"/><circle cx="540" cy="470" r="7"/>
+  </g>
+
+  <!-- eyes -->
+  <circle cx="330" cy="330" r="52" fill="#0d0221" stroke="#ff2a6d" stroke-width="7"/>
+  <circle cx="470" cy="330" r="52" fill="#0d0221" stroke="#ff2a6d" stroke-width="7"/>
+  <circle cx="330" cy="330" r="26" fill="#ff2a6d" filter="url(#glow)"/>
+  <circle cx="470" cy="330" r="26" fill="#ff2a6d" filter="url(#glow)"/>
+  <circle cx="320" cy="320" r="8" fill="#fff"/>
+  <circle cx="460" cy="320" r="8" fill="#fff"/>
+
+  <!-- nose and mouth grille -->
+  <rect x="388" y="378" width="24" height="38" rx="5" fill="#b967ff"/>
+  <rect x="295" y="436" width="210" height="46" rx="10" fill="#0d0221" stroke="#b967ff" stroke-width="5"/>
+  <g stroke="#ff71ce" stroke-width="5">
+    <line x1="330" y1="440" x2="330" y2="478"/><line x1="365" y1="440" x2="365" y2="478"/>
+    <line x1="400" y1="440" x2="400" y2="478"/><line x1="435" y1="440" x2="435" y2="478"/>
+    <line x1="470" y1="440" x2="470" y2="478"/>
+  </g>
+
+  <!-- neck and body -->
+  <rect x="360" y="500" width="80" height="55" fill="#1a0933" stroke="#b967ff" stroke-width="5"/>
+  <path d="M190 780 V660 Q190 555 300 555 H500 Q610 555 610 660 V780 Z" fill="#2a0f4d" stroke="#b967ff" stroke-width="7"/>
+  <rect x="325" y="605" width="150" height="100" rx="12" fill="#0d0221" stroke="#ff2a6d" stroke-width="5"/>
+  <text x="400" y="672" text-anchor="middle" font-family="monospace" font-size="52" font-weight="bold" fill="#f3e8ff">07</text>
+  <circle cx="230" cy="640" r="10" fill="#05ffa1"/>
+  <circle cx="570" cy="640" r="10" fill="#ffd166"/>
+</svg>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login Page | Cyberdeck Arcade</title>
+        <meta name="description" content="Login into Cyberdeck Arcade.">
+        <link rel="icon" href="imazhet/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small>ARCADE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="puzzle.html">Puzzle</a></li>
+        <li><a href="hack.html">Hack</a></li>
+        <li><a href="login.html" aria-current="page">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+        <article class="card form-card">
+          <h1>Log in</h1>
+          <form id="loginForm" novalidate>
+            <fieldset>
+              <legend>Your account</legend>
+              <div class="field">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" autocomplete="username" required>
+              </div>
+              <div class="field">
+                <label for="password">Password</label>
+                <div class="password-field">
+                  <input type="password" id="password" name="password" autocomplete="current-password" required>
+                  <button type="button" class="toggle-password" data-target="password" aria-pressed="false">Show</button>
+                </div>
+              </div>
+              <label class="option"><input type="checkbox" name="remember"> Remember me</label>
+            </fieldset>
+            <p class="message" id="formMessage" aria-live="polite"></p>
+            <div class="button-row">
+              <button class="btn" type="submit">Log in</button>
+              <a class="btn btn-outline" href="register.html">I need an account</a>
+            </div>
+          </form>
+        </article>
+      </div>
+      <aside>
+        <section class="card">
+          <h2>Why log in?</h2>
+          <p class="muted">Your points and your place on the leaderboard are saved to your account.</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Cyberdeck Arcade</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Cyberdeck Arcade</title>
+  <meta name="description" content="Cyberpunk games: quiz, puzzles and a password hacking game.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small></small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="puzzle.html">Puzzle</a></li>
+        <li><a href="hack.html">Hack</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+
+        <article class="card hero">
+          <h1>Welcome to the Deck</h1>
+          <p>Three hacker-style games in one place: answer a cyber quiz, solve picture puzzles and crack the terminal password. Create an account to collect points and climb the leaderboard.</p>
+          <div class="button-row">
+            <a class="btn" href="register.html">Create account</a>
+            <a class="btn btn-outline" href="login.html">Log in</a>
+          </div>
+        </article>
+
+        <section class="slider" aria-label="Featured games">
+          <div class="slides" id="slides">
+            <div class="slide">
+              <img src="images/city.svg" alt="Neon city skyline at sunset">
+              <div class="slide-text"><h2>Picture Puzzle</h2><p>Swap the pieces until the neon city is back together.</p><a class="btn btn-small" href="puzzle.html">Play</a></div>
+            </div>
+            <div class="slide">
+              <img src="images/circuit.svg" alt="Glowing circuit board">
+              <div class="slide-text"><h2>Memory Match</h2><p>Find the identical pairs as fast as you can.</p><a class="btn btn-small" href="puzzle.html">Play</a></div>
+            </div>
+            <div class="slide">
+              <img src="images/robot.svg" alt="Cyberpunk robot face">
+              <div class="slide-text"><h2>Crack the Password</h2><p>Use clues and hints to find the secret word.</p><a class="btn btn-small" href="hack.html">Play</a></div>
+            </div>
+          </div>
+          <button class="slider-btn prev" id="prev" type="button" aria-label="Previous slide">&#10094;</button>
+          <button class="slider-btn next" id="next" type="button" aria-label="Next slide">&#10095;</button>
+          <div class="dots" id="dots"></div>
+        </section>
+
+        <section class="card-row" aria-label="Games">
+          <article class="card">
+            <h2>Cyber Quiz</h2>
+            <p>10 random questions about networks, security and electronics. +10 points for each right answer.</p>
+            <a class="btn btn-small" href="quiz.html">Open quiz</a>
+          </article>
+          <article class="card">
+            <h2>Puzzles</h2>
+            <p>Memory match with identical icons, plus an image puzzle with three pictures and two sizes.</p>
+            <a class="btn btn-small" href="puzzle.html">Open puzzles</a>
+          </article>
+          <article class="card">
+            <h2>Hack Terminal</h2>
+            <p>Guess the password. Easy mode with clues, hints and 6 tries.</p>
+            <a class="btn btn-small" href="hack.html">Open terminal</a>
+          </article>
+        </section>
+
+      </div>
+
+      <aside>
+        <section class="card">
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li>Register an account.</li>
+            <li>Log in.</li>
+            <li>Play any game.</li>
+            <li>Collect points.</li>
+          </ol>
+        </section>
+        <section class="card">
+          <h2>Did you know?</h2>
+          <p class="muted">The first computer bug was a real moth found inside a relay of the Harvard Mark II in 1947.</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

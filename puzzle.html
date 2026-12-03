@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puzzles | Cyberdeck Arcade</title>
+  <meta name="description" content="Memory match and image puzzle games.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">&#9650;</span>
+      <span>CYBERDECK<small>ARCADE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="puzzle.html" aria-current="page">Puzzle</a></li>
+        <li><a href="hack.html">Hack</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </header>
+
+  <main>
+
+    <section class="layout">
+      <div class="content">
+
+        <article class="card">
+          <h1>Memory Match</h1>
+          <p>Flip two tiles. If the icons are identical they stay open. Match them all!</p>
+          <div class="controls">
+            <label for="memLevel">Difficulty</label>
+            <select id="memLevel">
+              <option value="easy">Easy (6 pairs)</option>
+              <option value="medium">Medium (8 pairs)</option>
+              <option value="hard">Hard (12 pairs)</option>
+            </select>
+            <button class="btn btn-small" id="memStart" type="button">New game</button>
+            <button class="btn btn-small btn-outline" id="memHint" type="button">Hint</button>
+          </div>
+          <p class="stats">Moves: <span id="memMoves">0</span> | Time: <span id="memTime">0:00</span> | Rating: <span id="memStars">★★★</span></p>
+          <div class="memory-board" id="memoryBoard"></div>
+          <p class="message" id="memMessage" aria-live="polite"></p>
+        </article>
+
+        <article class="card">
+          <h1>Image Puzzle</h1>
+          <p>Click one piece, then another, to swap them. Rebuild the picture shown on the right.</p>
+          <div class="controls">
+            <label for="puzPicture">Picture</label>
+            <select id="puzPicture">
+              <option value="city">Neon city</option>
+              <option value="circuit">Circuit board</option>
+              <option value="robot">Robot</option>
+            </select>
+            <label for="puzSize">Size</label>
+            <select id="puzSize">
+              <option value="3">3 x 3 (easy)</option>
+              <option value="4">4 x 4 (hard)</option>
+            </select>
+            <button class="btn btn-small" id="puzStart" type="button">Shuffle</button>
+            <button class="btn btn-small btn-outline" id="puzHint" type="button">Show / hide correct</button>
+          </div>
+          <div class="puzzle-area">
+            <div class="puzzle-board" id="puzzleBoard"></div>
+            <div class="puzzle-side">
+              <p class="small muted">Target picture</p>
+              <img class="preview-img" id="puzzlePreview" src="images/city.svg" alt="The finished puzzle picture">
+              <p class="stats">Moves: <span id="puzMoves">0</span></p>
+            </div>
+          </div>
+          <p class="message" id="puzMessage" aria-live="polite"></p>
+        </article>
+
+      </div>
+
+      <aside>
+        <section class="card">
+          <h2>Tips</h2>
+          <ul class="steps">
+            <li>Memory: use the Hint button if you are stuck (+3 seconds).</li>
+            <li>Puzzle: start with the corners.</li>
+            <li>Puzzle: the green outline shows pieces in the right place.</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Points</h2>
+          <p class="muted">Log in to earn points: up to 30 for memory, 30 or 40 for the image puzzle.</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Cyberdeck Arcade - student project</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/memory.js"></script>
+  <script src="js/puzzle.js"></script>
+</body>
+</html>

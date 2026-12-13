@@ -315,6 +315,8 @@ aside {
   cursor: pointer;
 }
 .dot.active { background: var(--red); border-color: var(--red); }
+
+/*
 FAQJA LOGINIT
 Forma e login-it: fushat, fjalekalimi me Show/Hide, Remember me, jane ktu.
 */

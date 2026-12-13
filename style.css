@@ -403,6 +403,7 @@ select:focus {
 }
 
 /*--------------------FAQJA REGISTER------------------*/
+.row {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;

@@ -498,3 +498,116 @@ LEADERBOARD
 .leaderboard li span:first-of-type { flex: 1; }
 
 .leaderboard li.me { color: var(--mint); }
+
+/*
+FAQJA PUZZLE
+Dy lojrat e memory match e puzzle me imazh.
+*/
+
+/* 
+MEMORY MATCH
+*/
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.controls select { width: auto; }
+
+/* nJS e vendosim numrin e kolonave (--cols) sipas veshtersis */
+.memory-board {
+  --cols: 4;                                
+  --tile: calc((100% - (var(--cols) - 1) * 8px) / var(--cols)); 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;      /* MOS E PREK COLS SE PRISHET MEMORY */
+}
+
+.tile {
+  flex: 1 0 calc(var(--tile) - 1px);    
+  max-width: var(--tile);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.6rem, 6vw, 2.6rem);
+  color: var(--text);
+  background: var(--panel-light);
+  border: 2px solid var(--purple);
+  cursor: pointer;
+}
+
+.tile:hover:not(:disabled) { border-color: var(--red); }
+
+.tile .icon { display: none; }
+
+.tile .back { color: var(--purple); }
+
+.tile.flipped .icon,
+.tile.matched .icon { display: block; }
+
+.tile.flipped .back,
+.tile.matched .back { display: none; }
+
+.tile.flipped { border-color: var(--pink); background: #3a1670; }
+
+.tile.matched { border-color: var(--mint); box-shadow: 0 0 12px var(--mint); cursor: default; }
+
+/* 
+PUZZLE ME IMAZH
+*/
+
+.puzzle-area {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+/* nJS e vendosim madhesin (--size): 3 ose 4 */
+.puzzle-board {
+  --size: 3;                                   
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1 1 320px;
+  max-width: 480px;
+  border: 3px solid var(--purple);
+  background: #000;
+}
+
+.piece {
+  flex: 1 0 calc(100% / var(--size) - 1px);
+  max-width: calc(100% / var(--size));
+  aspect-ratio: 1;
+  background-repeat: no-repeat;
+  background-size: calc(var(--size) * 100%) calc(var(--size) * 100%);
+  border: 1px solid rgba(13, 2, 33, 0.85);
+  cursor: pointer;
+}
+
+.piece:hover { filter: brightness(1.25); }
+
+.piece.selected { outline: 4px solid var(--mint); outline-offset: -4px; }
+
+.piece.right { box-shadow: inset 0 0 0 3px var(--mint); }
+
+.puzzle-side {
+  flex: 1 1 160px;
+  max-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.preview-img {
+  display: block;
+  width: 100%;
+  border: 2px solid var(--pink);
+}

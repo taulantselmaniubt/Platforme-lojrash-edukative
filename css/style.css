@@ -677,3 +677,26 @@ RESPONSIVITETI NE DEVICE TE TJERA
   /* Home */
   .slide { aspect-ratio: 16 / 10; }
 }
+
+/* --------------TELEFON--------------- */
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.35rem; }
+  main { padding: 14px; }
+  .site-header { padding: 12px; flex-direction: column; }
+  .main-nav ul { justify-content: center; }
+  .main-nav a { padding: 8px 10px; }
+  .card { padding: 14px; }
+  .site-footer { justify-content: center; text-align: center; }
+
+  /* ----------- Home ---------------- */
+  .slide { aspect-ratio: 4 / 5; }
+  .slide-text { padding: 12px 12px 44px; }
+  .slider-btn { top: 35%; width: 36px; height: 48px; }
+
+  /* ----------- Puzzle ---------------*/
+  .puzzle-side { max-width: none; flex: 1 1 100%; }
+
+  /* ----------- Hack ---------------- */
+  .word-btn { flex: 1 1 40%; text-align: center; padding: 12px 8px; }
+}

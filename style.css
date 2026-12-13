@@ -202,3 +202,51 @@ Krejt butonat e kan ket stilizim.
   gap: 12px;
   margin-top: 12px;
 }
+
+
+/* ----------STRUKTURA E FAQES ---------- */
+main {
+  flex: 1;                      
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--gap);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap);
+}
+.content {
+  flex: 3;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+aside {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.card {
+  padding: 20px;
+  background: rgba(26, 9, 51, 0.88);
+  border: 1px solid var(--purple);
+  border-left: 5px solid var(--red);
+  box-shadow: 0 0 18px rgba(185, 103, 255, 0.2);
+}
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+.card-row > article {
+  flex: 1 1 240px;
+}
+.hero p { font-size: 1.05rem; }

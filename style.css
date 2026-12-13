@@ -93,3 +93,72 @@ p { margin-bottom: 10px; }
   outline: 3px dashed var(--mint);
   outline-offset: 3px;
 }
+/* ---------- HEADER + MENYJA ---------- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 24px;
+  background: rgba(26, 9, 51, 0.95);
+  border-bottom: 2px solid var(--red);
+  box-shadow: 0 4px 24px rgba(255, 42, 109, 0.35);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--title-font);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1.1;
+}
+.logo-mark {
+  font-size: 2rem;
+  color: var(--red);
+  text-shadow: 0 0 12px var(--red);
+}
+.logo small {
+  display: block;
+  font-family: var(--body-font);
+  font-weight: 400;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  color: var(--muted);
+}
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+}
+.main-nav a {
+  display: block;
+  padding: 8px 16px;
+  color: var(--muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 3px solid transparent;
+}
+.main-nav a:hover {
+  color: var(--text);
+  border-bottom-color: var(--purple);
+}
+.main-nav a[aria-current="page"] {
+  color: #fff;
+  background: rgba(255, 42, 109, 0.2);
+  border-bottom-color: var(--red);
+  text-shadow: 0 0 8px var(--red);
+}
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.user-name { color: var(--mint); }

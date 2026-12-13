@@ -315,3 +315,87 @@ aside {
   cursor: pointer;
 }
 .dot.active { background: var(--red); border-color: var(--red); }
+FAQJA LOGINIT
+Forma e login-it: fushat, fjalekalimi me Show/Hide, Remember me, jane ktu.
+*/
+
+.form-card {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding: 16px;
+  border: 1px solid var(--purple);
+}
+
+legend {
+  padding: 0 8px;
+  font-family: var(--title-font);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label { font-size: 0.9rem; color: var(--muted); }
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 2px solid var(--purple);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--red);
+  box-shadow: 0 0 10px var(--red);
+}
+
+/* Input-i + butoni Show/Hide njani te tjetri. Funksioni i butonit e kemi ne main.js */
+.password-field {
+  display: flex;
+  gap: 8px;
+}
+
+.password-field input { flex: 1; }
+
+.toggle-password {
+  padding: 0 16px;
+  font-family: var(--body-font);
+  font-size: 0.9rem;
+  color: var(--text);
+  background: var(--panel-light);
+  border: 2px solid var(--purple);
+  cursor: pointer;
+}
+
+.toggle-password:hover { background: var(--purple); }
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+}

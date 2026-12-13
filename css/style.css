@@ -611,3 +611,54 @@ PUZZLE ME IMAZH
   width: 100%;
   border: 2px solid var(--pink);
 }
+
+/*FAQJA HACK loja e fjalekalimit: fjalet, maska e lista e provave.*/
+
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.word-btn {
+  padding: 12px 20px;
+  font-family: var(--body-font);
+  font-size: 1.25rem;
+  letter-spacing: 0.25em;
+  color: var(--text);
+  background: var(--panel-light);
+  border: 2px solid var(--purple);
+  cursor: pointer;
+}
+
+.word-btn:hover:not(:disabled) { border-color: var(--red); box-shadow: 0 0 10px var(--red); }
+
+.word-btn:disabled { cursor: default; }
+
+.word-btn.removed { opacity: 0.3; text-decoration: line-through; }
+
+.word-btn.tried { border-color: var(--red); color: var(--muted); }
+
+.word-btn.right { border-color: var(--mint); background: rgba(5, 255, 161, 0.2); }
+
+.mask {
+  font-size: 1.6rem;
+  letter-spacing: 0.4em;
+  color: var(--mint);
+}
+
+.guess-log {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.guess-log li {
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.3);
+  border-left: 3px solid var(--red);
+}
+

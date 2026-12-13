@@ -401,3 +401,24 @@ select:focus {
   font-size: 1rem;
   cursor: pointer;
 }
+
+/*--------------------FAQJA REGISTER------------------*/
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.row > .field { flex: 1 1 200px; }
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--red);
+}
+
+.option-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}

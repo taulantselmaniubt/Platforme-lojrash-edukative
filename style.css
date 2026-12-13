@@ -250,3 +250,68 @@ aside {
   flex: 1 1 240px;
 }
 .hero p { font-size: 1.05rem; }
+
+/* ----------SLIDER (faqja kryesore) ---------- */
+.slider {
+  position: relative;
+  overflow: hidden;             
+  border: 2px solid var(--purple);
+  box-shadow: 0 0 24px rgba(255, 42, 109, 0.35);
+}
+.slides {
+  display: flex;               
+  transition: transform 0.5s ease;
+}
+.slide {
+  position: relative;
+  flex: 0 0 100%;               
+  aspect-ratio: 16 / 8;
+}
+.slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px 70px 36px;
+  background: linear-gradient(transparent, rgba(13, 2, 33, 0.95));
+}
+.slide-text h2 { margin-bottom: 4px; }
+.slide-text p { margin-bottom: 8px; }
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 56px;
+  font-size: 1.4rem;
+  color: #fff;
+  background: rgba(13, 2, 33, 0.7);
+  border: 2px solid var(--red);
+  cursor: pointer;
+}
+.slider-btn:hover { background: var(--red); }
+.slider-btn.prev { left: 10px; }
+.slider-btn.next { right: 10px; }
+.dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.dot {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--purple);
+  background: transparent;
+  cursor: pointer;
+}
+.dot.active { background: var(--red); border-color: var(--red); }

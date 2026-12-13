@@ -700,3 +700,8 @@ RESPONSIVITETI NE DEVICE TE TJERA
   /* ----------- Hack ---------------- */
   .word-btn { flex: 1 1 40%; text-align: center; padding: 12px 8px; }
 }
+
+/* Ne qoftese kerkohet me pas ma pak animacion */
+@media (prefers-reduced-motion: reduce) {
+  .slides { transition: none; }
+}

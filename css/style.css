@@ -662,3 +662,18 @@ PUZZLE ME IMAZH
   border-left: 3px solid var(--red);
 }
 
+/*
+RESPONSIVITETI NE DEVICE TE TJERA
+/*
+
+/* TABLET */
+@media (max-width: 900px) {
+  .layout { flex-direction: column; }
+  .layout > .content,
+  .layout > aside { width: 100%; flex: none; }
+  aside { min-width: 0; }
+  .site-header { justify-content: center; }
+
+  /* Home */
+  .slide { aspect-ratio: 16 / 10; }
+}

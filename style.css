@@ -423,3 +423,78 @@ input[type="checkbox"] {
   flex-wrap: wrap;
   gap: 8px 22px;
 }
+
+/*
+FAQJA QUIZ
+Pyetja, pergjigjet e renditja.
+Nese shtojm ndonje pyetje tre, shtoje ne questions.js, mos prek css ska nevoje.
+ */
+
+.question-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.question-box h2 {
+  font-family: var(--body-font);
+  font-size: 1.25rem;
+  text-transform: none;
+  letter-spacing: 0;
+  text-shadow: none;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice-btn {
+  padding: 12px 16px;
+  text-align: left;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--panel-light);
+  border: 2px solid var(--purple);
+  cursor: pointer;
+}
+
+.choice-btn:hover:not(:disabled) { border-color: var(--red); box-shadow: 0 0 10px var(--red); }
+
+.choice-btn:disabled { cursor: default; }
+
+.choice-btn.correct { border-color: var(--mint); background: rgba(5, 255, 161, 0.18); }
+
+.choice-btn.wrong { border-color: var(--red); background: rgba(255, 42, 109, 0.2); }
+
+/* 
+LEADERBOARD
+*/
+
+/* Numrat 1. 2. 3. jane tbera me counter */
+.leaderboard {
+  list-style: none;
+  counter-reset: rank;
+}
+
+.leaderboard li {
+  counter-increment: rank;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 4px;
+  border-bottom: 1px dotted var(--purple);
+}
+
+.leaderboard li::before {
+  content: counter(rank) ".";
+  min-width: 28px;
+  color: var(--muted);
+}
+
+.leaderboard li span:first-of-type { flex: 1; }
+
+.leaderboard li.me { color: var(--mint); }
